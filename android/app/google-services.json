@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "809469315582",
+    "project_id": "clinix-db",
+    "storage_bucket": "clinix-db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:809469315582:android:ac7814df54f642317998af",
+        "android_client_info": {
+          "package_name": "com.example.clinix"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "809469315582-fslp5kspq5ufon78jd5hh9cc24h1la3q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOaRnE-pubqZxQ86eaZ1EYx_lqWnjIUQI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "809469315582-fslp5kspq5ufon78jd5hh9cc24h1la3q.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "809469315582-dsmc9oddr9ivd2qtian756u4cugaofbe.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.clinix"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

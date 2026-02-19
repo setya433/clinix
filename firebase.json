@@ -1,0 +1,48 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "clinix-db",
+          "appId": "1:809469315582:android:ac7814df54f642317998af",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "clinix-db",
+          "configurations": {
+            "android": "1:809469315582:android:ac7814df54f642317998af",
+            "ios": "1:809469315582:ios:969b9ccb3e1748227998af"
+          }
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "clinix-db",
+          "appId": "1:809469315582:ios:969b9ccb3e1748227998af",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "predeploy": [
+        "npm --prefix \"$RESOURCE_DIR\" run lint",
+        "npm --prefix \"$RESOURCE_DIR\" run build"
+      ]
+    }
+  ]
+}
